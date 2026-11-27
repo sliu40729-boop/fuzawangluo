@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-27">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="count" type="long" />
+      <attribute id="1" title="frac" type="double" />
+      <attribute id="2" title="sal" type="double" />
+    </attributes>
+    <nodes>
+      <node id="尼泊尔" label="尼泊尔" />
+      <node id="泰国" label="泰国" />
+      <node id="菲律宾" label="菲律宾" />
+      <node id="越南" label="越南" />
+      <node id="马来西亚" label="马来西亚" />
+    </nodes>
+    <edges>
+      <edge source="泰国" target="越南" id="0" weight="2">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1.5" />
+          <attvalue for="2" value="2.0" />
+        </attvalues>
+      </edge>
+      <edge source="泰国" target="马来西亚" id="1" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.5" />
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="菲律宾" target="马来西亚" id="2" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="3.0" />
+        </attvalues>
+      </edge>
+      <edge source="越南" target="马来西亚" id="3" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.5" />
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

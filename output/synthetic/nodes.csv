@@ -1,0 +1,6 @@
+﻿country,degree,in_largest_component,closeness
+马来西亚,3,True,1.0
+泰国,2,True,0.75
+越南,2,True,0.75
+菲律宾,1,True,0.6
+尼泊尔,0,False,

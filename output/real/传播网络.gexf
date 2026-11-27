@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-27">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="count" type="long" />
+      <attribute id="1" title="frac" type="double" />
+      <attribute id="2" title="sal" type="double" />
+    </attributes>
+    <nodes>
+      <node id="印度尼西亚" label="印度尼西亚" />
+      <node id="坦桑尼亚" label="坦桑尼亚" />
+      <node id="埃及" label="埃及" />
+      <node id="尼泊尔" label="尼泊尔" />
+      <node id="文莱" label="文莱" />
+      <node id="新加坡" label="新加坡" />
+      <node id="泰国" label="泰国" />
+      <node id="肯尼亚" label="肯尼亚" />
+      <node id="菲律宾" label="菲律宾" />
+      <node id="越南" label="越南" />
+      <node id="马来西亚" label="马来西亚" />
+    </nodes>
+    <edges>
+      <edge source="印度尼西亚" target="泰国" id="0" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="印度尼西亚" target="菲律宾" id="1" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="印度尼西亚" target="越南" id="2" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="坦桑尼亚" target="肯尼亚" id="3" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="文莱" target="新加坡" id="4" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="文莱" target="越南" id="5" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="文莱" target="马来西亚" id="6" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="新加坡" target="马来西亚" id="7" weight="3">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2.3333333333333335" />
+          <attvalue for="2" value="2.3333333333333335" />
+        </attvalues>
+      </edge>
+      <edge source="新加坡" target="越南" id="8" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="泰国" target="菲律宾" id="9" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="泰国" target="越南" id="10" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="菲律宾" target="越南" id="11" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="越南" target="马来西亚" id="12" weight="1">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0.3333333333333333" />
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
